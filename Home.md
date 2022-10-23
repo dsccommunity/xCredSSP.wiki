@@ -1,6 +1,6 @@
 # Welcome to the xCredSSP wiki
 
-<sup>*xCredSSP v1.4.0*</sup>
+<sup>*xCredSSP v1.4.1-preview0001*</sup>
 
 Here you will find all the information you need to make use of the xCredSSP
 DSC resources in the latest release. This includes details of the resources
